@@ -1,0 +1,3 @@
+[submodule "universal-flashcard-app"]
+	path = universal-flashcard-app
+	url = https://github.com/ryan-neville/universal-flashcard-app.git

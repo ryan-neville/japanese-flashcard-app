@@ -203,12 +203,25 @@ function FlashcardsView() {
         </p>
       </div>
 
-      <AppLink
-        to="/phrasebook"
-        className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 active:bg-white/30 text-white text-sm font-medium transition-colors border border-white/10 touch-manipulation"
-      >
-        Phrasebook →
-      </AppLink>
+      <div className="flex items-center gap-3">
+        <AppLink
+          to="/phrasebook"
+          className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 active:bg-white/30 text-white text-sm font-medium transition-colors border border-white/10 touch-manipulation"
+        >
+          Phrasebook →
+        </AppLink>
+
+        {/* Sibling project: the same app generalized to 35 languages. Not
+            deployed yet, so this points at the repo rather than a live URL. */}
+        <a
+          href="https://github.com/ryan-neville/universal-flashcard-app"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 active:bg-white/30 text-white text-sm font-medium transition-colors border border-white/10 touch-manipulation"
+        >
+          35 Languages →
+        </a>
+      </div>
 
       <ControlsMenu
         mode={mode}
