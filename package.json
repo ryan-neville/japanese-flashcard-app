@@ -3,8 +3,12 @@
   "version": "5.8.2",
   "private": true,
   "scripts": {
+    "sync:universal-audio": "node scripts/sync-universal-audio.mjs",
+    "predev": "npm run sync:universal-audio",
     "dev": "next dev",
+    "predev:lan": "npm run sync:universal-audio",
     "dev:lan": "next dev -H 0.0.0.0 -p 3002",
+    "prebuild": "npm run sync:universal-audio",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

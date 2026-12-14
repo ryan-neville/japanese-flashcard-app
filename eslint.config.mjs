@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Separate app, its own lint config — not part of this build.
+    "universal-flashcard-app/**",
   ]),
 ]);
 
