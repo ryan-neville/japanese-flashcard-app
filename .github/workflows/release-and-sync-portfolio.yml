@@ -40,6 +40,9 @@ jobs:
         with:
           fetch-depth: 0
           ref: main
+          # universal-flashcard-app is a public submodule (app/universal/
+          # imports it directly), so this needs no credentials to fetch.
+          submodules: true
 
       - name: Determine next version from conventional commits
         id: bump
